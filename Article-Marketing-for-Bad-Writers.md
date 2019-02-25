@@ -10,7 +10,7 @@ If you are going to engage in article marketing you want to keep in mind why it 
 
 Article Marketing Mistake #1: Not Including Links
 
-Too many website owners attempting to engage in article marketing fail to include a link to their website in the body or the author bio of the article.  You can write the best article in the history of man and get absolutely no value out of it if you fail to have links from the [read full article](https://app-reviews.org/app-store-optimization/). You need to pay careful attention about how to include a link in the article.  Each article distribution site may have slightly different rules.  A non-working link has minimal value.  The real value in article marketing is when you have working links in your article.  A working link is one you can click on and go immediately to your site.
+Too many website owners attempting to engage in article marketing fail to include a link to their website in the body or the author bio of the article.  You can write the best article in the history of man and get absolutely no value out of it if you fail to have links. You need to pay careful attention about how to include a link in the article.  Each article distribution site may have slightly different rules.  A non-working link has minimal value.  The real value in article marketing is when you have working links in your article.  A working link is one you can click on and go immediately to your site.
 
 Article Marketing Mistake #2: Garbage In, Garbage Out
 
